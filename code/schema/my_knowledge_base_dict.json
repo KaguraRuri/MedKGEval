@@ -1,0 +1,14 @@
+{
+  "node": 
+  {
+  "疾病": {
+    "node_type": "疾病",
+    "needed_attr": ["stage", "diseaseSite", "multipleGroups", "prognosticSurvivalTime", "department", "prognosis", "diagnosis", "check", "cause", "pathologicalType", "drugTherapy", "symptomAndSign", "treatmentPrograms", "complication", "auxiliaryExamination", "pathophysiology", "operation", "diseaseRate", "spreadWay", "checkSubject", "adjuvantTherapy"]
+  }, 
+  "药物": {
+      "node_type": "药物",
+      "needed_attr": ["ingredients", "OTCType", "adverseReactions", "contraindications", "indications", "precautions", "type"]
+    }
+  }
+
+}
